@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jan Stetina - portfolio</title>
+    <link href="./SCSS/custom.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    data-bs-spy="scroll"
+    data-bs-target="#navbar"
+    data-bs-offset="80"
+    tabindex="0"
+    class="text-bg-dark"
+  >
+    <header id="header">
+      <nav
+        id="navbar"
+        class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top py-1"
+      >
+        <div class="container-fluid">
+          <a
+            href="#about"
+            class="d-flex mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none"
+          >
+            <span class="fs-4 text-light">Portfolio</span>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarCollapse"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse montserrat-p"
+            id="navbarCollapse"
+          >
+            <ul class="nav navbar-nav ms-auto fs-6">
+              <li class="nav-item">
+                <a class="nav-link" href="#about">aboutMe</a>
+              </li>
+              <!-- <li class="nav-item">
+                <a class="nav-link" href="#skills">techSkills</a>
+              </li> -->
+              <li class="nav-item">
+                <a class="nav-link" href="#projects">myProjects</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#hobbies">myHobbies</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contact">contactForm</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main id="main" class="p-2">
+      <section id="about" class="vh-100 d-flex align-items-center">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-8">
+              <h1>Jan Stetina</h1>
+              <h2 class="text-primary">Junior .NET Developer</h2>
+              <p>
+                This portfolio presents projects developed during my retraining
+                program at VSB – Technical University of Ostrava – Lifelong
+                Learning Centre. The course was conducted on-site from October
+                2025 to March 2026 and focused on Object-Oriented Programming
+                and Web Application Development. Throughout the program, I
+                worked on practical assignments covering C#, Java, .NET Core,
+                Spring Boot, REST APIs, databases, PHP, modern front-end
+                technologies and more.
+              </p>
+              <p>
+                The retraining strengthened my understanding of software design
+                principles and clean code practices. In the future, I would like
+                to further specialize in .NET development, deepen my knowledge
+                of backend architecture, and continue building robust and
+                maintainable web applications.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="skills">
+        <div class="container-xl">
+          <h2>Technical skills</h2>
+          <div class="row g-2">
+            <div class="col-sm-12 col-md-6">
+              <div class="border rounded p-3">
+                <h3 class="text-center">Basics</h3>
+                <div class="d-flex justify-content-center flex-wrap gap-3">
+                  <figure class="figure">
+                    <i class="fa-brands fa-html5 fs-2" title="HTML5"></i>
+                    <figcaption class="figure-caption">HTML5</figcaption>
+                  </figure>
+                  <figure class="figure">
+                    <i class="fa-brands fa-css3-alt fs-2" title="CSS3"></i>
+                    <figcaption class="figure-caption">CSS3</figcaption>
+                  </figure>
+                  <figure class="figure">
+                    <i
+                      class="fa-brands fa-bootstrap fs-2"
+                      title="Bootstrap"
+                    ></i>
+                    <figcaption class="figure-caption">Bootstrap</figcaption>
+                  </figure>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-12 col-md-6">
+              <div class="border rounded p-3">
+                <h3 class="text-center">Front-end</h3>
+                <div class="d-flex justify-content-center flex-wrap gap-3">
+                  <figure class="figure">
+                    <i class="fa-brands fa-js fs-2" title="JavaScript"></i>
+                    <figcaption class="figure-caption">JavaScript</figcaption>
+                  </figure>
+                  <figure class="figure">
+                    <i class="fa-brands fa-react fs-2" title="React"></i>
+                    <figcaption class="figure-caption">React</figcaption>
+                  </figure>
+                  <figure class="figure">
+                    <i class="fa-solid fa-hashtag fs-2" title="Razor Pages"></i>
+                    <figcaption class="figure-caption">Razor Pages</figcaption>
+                  </figure>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-12 col-md-6">
+              <div class="border rounded p-3">
+                <h3 class="text-center">Back-end</h3>
+                <div class="d-flex justify-content-center flex-wrap gap-3">
+                  <figure class="figure">
+                    <i
+                      class="fa-solid fa-hashtag fs-2"
+                      title="C# and .NET Core"
+                    ></i>
+                    <figcaption class="figure-caption">C#&.NET 10</figcaption>
+                  </figure>
+                  <figure class="figure">
+                    <i
+                      class="fa-brands fa-java fs-2"
+                      title="Java and Spring Boot"
+                    ></i>
+                    <figcaption class="figure-caption">
+                      Java&Spring Boot
+                    </figcaption>
+                  </figure>
+                  <figure class="figure">
+                    <i class="fa-brands fa-php fs-2" title="PHP"></i>
+                    <figcaption class="figure-caption">PHP 8</figcaption>
+                  </figure>
+                </div>
+              </div>
+            </div>
+            <div class="col-sm-12 col-md-6">
+              <div class="border rounded p-3">
+                <h3 class="text-center">Other</h3>
+                <div class="d-flex justify-content-center flex-wrap gap-3">
+                  <figure class="figure">
+                    <i class="fa-solid fa-gear fs-2" title="REST API"></i>
+                    <figcaption class="figure-caption">REST API</figcaption>
+                  </figure>
+                  <figure class="figure">
+                    <i class="fa-solid fa-database fs-2" title="SQL"></i>
+                    <figcaption class="figure-caption">SQL</figcaption>
+                  </figure>
+                  <figure class="figure">
+                    <i
+                      class="fa-brands fa-git-alt fs-2"
+                      title="Git and Git Hub"
+                    ></i>
+                    <figcaption class="figure-caption">Git&Git Hub</figcaption>
+                  </figure>
+                  <figure class="figure">
+                    <i
+                      class="fa-brands fa-docker fs-2"
+                      title="Docker and Docker Hub"
+                    ></i>
+                    <figcaption class="figure-caption">
+                      Docker&Docker Hub
+                    </figcaption>
+                  </figure>
+                  <figure class="figure">
+                    <i
+                      class="fa-solid fa-square-check fs-2"
+                      title="Selenium"
+                    ></i>
+                    <figcaption class="figure-caption">Selenium</figcaption>
+                  </figure>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="projects">
+        <div class="container-xl">
+          <h2>My school projects</h2>
+          <div
+            class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-xl-4 g-3"
+          >
+            <div class="col">
+              <div class="card h-100 shadow-sm">
+                <a
+                  href="https://schoolapp1125js.azurewebsites.net/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="pictures/magistri.jpeg"
+                    alt="School app front page view"
+                    class="card-img-top"
+                  />
+                </a>
+                <div class="card-body d-flex flex-column">
+                  <h3 class="card-title">ASP.NET project</h3>
+                  <p class="card-text">C#, EF Core, .NET 8 MVC, Azure</p>
+                  <div class="mt-auto">
+                    <a
+                      href="https://schoolapp1125js.azurewebsites.net/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-primary"
+                      >Visit</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 shadow-sm">
+                <a
+                  href="https://magistri11-25js.runasp.net/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="pictures/magistri.jpeg"
+                    alt="School app front page view"
+                    class="card-img-top"
+                  />
+                </a>
+                <div class="card-body d-flex flex-column">
+                  <h3 class="card-title">Spring Boot project</h3>
+                  <p class="card-text">Java, Spring Boot</p>
+                  <div class="mt-auto">
+                    <a
+                      href="https://magistri11-25js.runasp.net/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-primary"
+                      >Visit</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 shadow-sm">
+                <a
+                  href="https://getweath.azurewebsites.net"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="pictures/getweath.jpeg"
+                    alt="Swagger view for weather API"
+                    class="card-img-top"
+                  />
+                </a>
+                <div class="card-body d-flex flex-column">
+                  <h3 class="card-title">REST API project</h3>
+                  <p class="card-text">Java, REST API, Swagger UI, Azure</p>
+                  <div class="mt-auto">
+                    <a
+                      href="https://getweath.azurewebsites.net"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-primary"
+                      >Visit</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 shadow-sm">
+                <a
+                  href="https://1aneck.github.io/Aurora/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="pictures/aurora.jpeg"
+                    alt="Hotel booking page view"
+                    class="card-img-top"
+                  />
+                </a>
+                <div class="card-body d-flex flex-column">
+                  <h3 class="card-title">Bootstrap project</h3>
+                  <p class="card-text">Bootstrap, Git Hub</p>
+                  <div class="mt-auto">
+                    <a
+                      href="https://1aneck.github.io/Aurora/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-primary"
+                      >Visit</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 shadow-sm">
+                <a
+                  href="https://1aneck.github.io/akvarko/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="pictures/akvarko.jpeg"
+                    alt="Aquarium e-shop view"
+                    class="card-img-top"
+                  />
+                </a>
+                <div class="card-body d-flex flex-column">
+                  <h3 class="card-title">React project</h3>
+                  <p class="card-text">React + Vite, Git Hub</p>
+                  <div class="mt-auto">
+                    <a
+                      href="https://1aneck.github.io/akvarko/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-primary"
+                      >Visit</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 shadow-sm">
+                <a
+                  href="https://malki.endora.site/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="pictures/evidence.jpeg"
+                    alt="Evidence vozidel view"
+                    class="card-img-top"
+                  />
+                </a>
+                <div class="card-body d-flex flex-column">
+                  <h3 class="card-title">React project</h3>
+                  <p class="card-text">
+                    React + Vite, PHP, MariaDB, React Bootstrap
+                  </p>
+                  <div class="mt-auto">
+                    <a
+                      href="https://malki.endora.site/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn-primary"
+                      >Visit</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="hobbies">
+        <div class="container-xl">
+          <h2>Hobbies</h2>
+          <div class="row g-2">
+            <div class="col-12">
+              <div id="carouselExampleCaptions" class="carousel slide">
+                <div class="carousel-indicators">
+                  <button
+                    type="button"
+                    data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide-to="0"
+                    class="active"
+                    aria-current="true"
+                    aria-label="Slide 1"
+                  ></button>
+                  <button
+                    type="button"
+                    data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide-to="1"
+                    aria-label="Slide 2"
+                  ></button>
+                  <button
+                    type="button"
+                    data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide-to="2"
+                    aria-label="Slide 3"
+                  ></button>
+                </div>
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <div class="carousel-image-wrapper">
+                      <img
+                        src="pictures/books-kimberly-farmer-lUaaKCUANVI-unsplash.jpg"
+                        class="carousel-img"
+                        alt="Books by Kimberly Farmer"
+                      />
+                    </div>
+                    <div class="carousel-caption-custom text-center mt-3">
+                      <h5>Curiosity and technologies</h5>
+                      <p>
+                        I enjoy exploring new technologies and understanding how
+                        things work. I regularly read technical articles and
+                        experiment with small side projects to expand my
+                        knowledge beyond the classroom.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <div class="carousel-image-wrapper">
+                      <img
+                        src="pictures/window-patrick-schneider-_G0DrQjj3f8-unsplash.jpg"
+                        class="carousel-img"
+                        alt="Train window by Patrick Schneider"
+                      />
+                    </div>
+                    <div class="carousel-caption-custom text-center mt-3">
+                      <h5>Traveling, food, music and nature</h5>
+                      <p>
+                        Traveling broadens my perspective and inspires
+                        creativity. I appreciate good food, diverse cultures,
+                        music, and time spent in nature — all of which help me
+                        maintain balance.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <div class="carousel-image-wrapper">
+                      <img
+                        src="pictures/dice-joe-maldonado-hFSnuPi0t3Q-unsplash.jpg"
+                        class="carousel-img"
+                        alt="Dices by Joe Maldonado"
+                      />
+                    </div>
+                    <div class="carousel-caption-custom text-center mt-3">
+                      <h5>Games, plays, puzzles and fantasy</h5>
+                      <p>
+                        Board games, puzzles, roleplay... Anything that
+                        challenges strategic thinking and creativity and brings
+                        people together.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <button
+                  class="carousel-control-prev"
+                  type="button"
+                  data-bs-target="#carouselExampleCaptions"
+                  data-bs-slide="prev"
+                >
+                  <span
+                    class="carousel-control-prev-icon"
+                    aria-hidden="true"
+                  ></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button
+                  class="carousel-control-next"
+                  type="button"
+                  data-bs-target="#carouselExampleCaptions"
+                  data-bs-slide="next"
+                >
+                  <span
+                    class="carousel-control-next-icon"
+                    aria-hidden="true"
+                  ></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contact">
+        <div class="container-xl">
+          <h2>Contact form</h2>
+          <p>Coming later in 2026</p>
+          <p class="small">E-mail form powered by PHP</p>
+          <form action="" class="row g-2">
+            <div class="col-sm-12 col-md-4">
+              <label for="first-name" class="form-label">First name</label>
+              <input
+                type="text"
+                id="first-name"
+                name="firstName"
+                class="form-control"
+                placeholder="John"
+              />
+            </div>
+            <div class="col-sm-12 col-md-4">
+              <label for="last-name" class="form-label">Last name</label>
+              <input
+                type="text"
+                id="last-name"
+                name="lastName"
+                class="form-control"
+                placeholder="Doe"
+              />
+            </div>
+            <div class="col-sm-12 col-md-4">
+              <label for="email" class="form-label">E-mail address *</label>
+              <input
+                type="email"
+                id="email"
+                name="emailReq"
+                class="form-control"
+                placeholder="example@email.com"
+                required
+              />
+            </div>
+
+            <div class="col-12">
+              <label for="message" class="form-label">Message *</label>
+              <textarea
+                id="message"
+                name="messageReq"
+                class="form-control"
+                rows="3"
+                placeholder="Your message"
+                required
+              ></textarea>
+            </div>
+            <div class="col-12">
+              <button class="btn btn-primary" type="submit" disabled>
+                Send
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer id="footer"></footer>
+    <!--Konec-->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+      integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      document.querySelectorAll(".nav-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          const navbarCollapse = document.querySelector(".navbar-collapse");
+          if (navbarCollapse.classList.contains("show")) {
+            new bootstrap.Collapse(navbarCollapse).hide();
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,115 @@
+// Custom.scss
+// Option A: Include all of Bootstrap
+
+// Include any default variable overrides here (though functions won’t be available)
+
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+// Then add additional custom code here
+
+body {
+  padding-top: 70px;
+  position: relative;
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(180deg, #111 0%, #0d1117 100%);
+}
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+section {
+  margin-bottom: 1rem;
+  padding: 100px 0;
+}
+.navbar {
+  background: rgba(20, 20, 20, 0.85) !important;
+  backdrop-filter: blur(10px);
+}
+.btn-primary {
+  border-radius: 999px;
+  padding: 8px 20px;
+  font-weight: 500;
+}
+.figure-caption {
+  font-size: 0.7rem;
+  text-align: center;
+  color: white;
+}
+.figure {
+  font-size: 1.8rem;
+  margin: 0.5rem;
+  text-align: center;
+  color: white;
+}
+.figure i {
+  transition:
+    transform 0.2s ease,
+    color 0.2s ease;
+}
+
+.figure:hover i {
+  transform: scale(1.2);
+  color: #0d6efd;
+}
+.container-xl {
+  max-width: 1400px;
+}
+/* Carousel */
+.carousel-image-wrapper {
+  width: 100%;
+  height: 60vh;
+  overflow: hidden;
+}
+
+.carousel-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.carousel-caption {
+  display: none;
+}
+
+.carousel-caption-custom {
+  color: white;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 5%;
+}
+.carousel-indicators {
+  bottom: -40px;
+}
+#carouselExampleCaptions {
+  position: relative;
+  padding: 0 50px;
+}
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+.card {
+  border: none;
+  border-radius: 16px;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+#about h1 {
+  padding-top: 2rem;
+  font-size: 3rem;
+  font-weight: 700;
+}
+#about h2 {
+  font-weight: 500;
+  opacity: 0.85;
+}
